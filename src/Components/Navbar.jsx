@@ -10,6 +10,7 @@ const Navbar = () => {
   return (
     <nav className="bg-gray-900 shadow-xl border-b border-blue-600/50">
       <div className="flex justify-between items-center h-16 max-w-7xl mx-auto px-4">
+        {/* Logo */}
         <div className="flex-shrink-0">
           <a
             href="/"
@@ -19,13 +20,13 @@ const Navbar = () => {
           </a>
         </div>
 
+        {/* Nav Links */}
         <div className="flex items-baseline space-x-4">
           {navItems.map((item) => (
             <a
               key={item.name}
               href={item.href}
-              className="px-3 py-2 rounded-lg text-sm font-medium text-gray-300 transition-colors duration-200
-                         hover:bg-blue-700 hover:text-white"
+              className="px-3 py-2 rounded-lg text-sm font-medium text-gray-300 transition-colors duration-200 hover:bg-blue-700 hover:text-white"
             >
               {item.name}
             </a>
